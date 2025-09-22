@@ -1,0 +1,92 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dora Leonny Giselle - CV</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        /* CSS Styles */
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+            border-radius: 8px;
+        }
+        header {
+            text-align: center;
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+        }
+        h1 {
+            color: #007bff;
+            margin: 0;
+            font-size: 2.5em;
+            font-weight: 700;
+        }
+        .contact-info {
+            font-size: 1.1em;
+            margin: 10px 0;
+        }
+        .contact-info a {
+            color: #007bff;
+            text-decoration: none;
+        }
+            </div>
+        </section>
+        <section id="education">
+            <h2>Pendidikan (Education)</h2>
+            <div class="education-item">
+                <div class="job-title">Universitas Telkom - Jakarta, Indonesia</div>
+                <div class="date">Oct 2022 - Aug 2026 (Expected)</div>
+                <p>Bachelor of Information System, 3.26/4.00</p>
+                <ul>
+                    <li>Received funding support for a social innovation project in Innovillage 2023</li>
+                    <li>Internally selected for GEMASTIK 2024 – National Student Competition in Information and Communication Technology</li>
+                    <li>Finalist in the APBN Debate Competition – Focused on national budgeting and policy issues</li>
+                    <li>Participated in ONMIPA Regional 2023 (Chemistry field) – National-level science competition</li>
+                </ul>
+            </div>
+        </section>
+ <section id="organizational-experience">
+            <h2>Pengalaman Organisasi (Organizational Experiences)</h2>
+            <div class="org-item">
+                <div class="job-title">Innovillage - Jakarta</div>
+                <div class="date">Sep 2023 - Feb 2024</div>
+                <p>Team Leader + Hacker</p>
+                <p>A funding program organized by PT Telkom Indonesia with the goal of developing digital villages.</p>
+            </div>
+            <div class="org-item">
+                <div class="job-title">Final Project - Jakarta</div>
+                <div class="date">Jan 2021 - Present</div>
+                <p>Team Leader database system Padang restaurant</p>
+                <p>Assisted in creating a project timeline for database development in the final project for the Database course.</p>
+            </div>
+            <div class="org-item">
+                <div class="job-title">Bangkit Academy</div>
+                <div class="date">Sep 2024 - Jan 2025</div>
+                <p>Student</p>
+                <p>Bangkit Program is an independent study program organized by PT Dicoding Indonesia in collaboration with Google, Gojek, and Traveloka, aimed at developing digital talent among university students.</p>
+                <p>Completed 20 credits in ML topics including Deep Learning and NLP. Built FontFound, a real-time font detection app, and handled end-to-end project deployment with a collaborative team.</p>
+            </div>
+        </section>
+<section id="skills-awards">
+            <h2>Kemampuan, Penghargaan, dan Kompetisi (Skills, Awards, and Competitions)</h2>
+            <p><strong>Projects (2023):</strong></p>
+            <ul class="skills-list">
+                <li>Negotiating</li>
+                <li>Public Speaking</li>
+                <li>Pitching</li>
+                <li>Time, Task & Project Management</li>
+            </ul>
+            <!-- Add more skills if available, e.g., TensorFlow, Machine Learning, etc., based on summary -->
+            <p><strong>Key Skills:</strong> Data Analysis, Machine Learning (TensorFlow, Deep Learning, NLP), Databases, Network Systems, Research, Communication.</p>
+        </section>
+    </div>
+</body>
+</html>
